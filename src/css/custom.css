@@ -3,27 +3,27 @@
  * Robotic & Engineering Theme for Physical AI Book
  */
 :root {
-  --ifm-color-primary: #6f8db3;
-  --ifm-color-primary-dark: #6f8eb4;
-  --ifm-color-primary-darker: #202c3a;
-  --ifm-color-primary-darkest: #3d8ff3;
-  --ifm-color-primary-light: #267ce6;
-  --ifm-color-primary-lighter: #398ae8;
-  --ifm-color-primary-lightest: #9db1c5;
+  --ifm-color-primary: #222231ee;
+  --ifm-color-primary-dark: #e8effa;
+  --ifm-color-primary-darker: #f1f4f8;
+  --ifm-color-primary-darkest: #e7edf3;
+  --ifm-color-primary-light: #eaeef1;
+  --ifm-color-primary-lighter: #e4e8ee;
+  --ifm-color-primary-lightest: #e4ebf1;
   --ifm-code-font-size: 95%;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+  --docusaurus-highlighted-code-line-bg: rgba(253, 249, 249, 0.993);
 }
 
 
 /* Dark Mode: The real "Robotic" feel */
 [data-theme='dark'] {
-  --ifm-color-primary: #29e3ff;
-  --ifm-color-primary-dark: #0adfff;
-  --ifm-color-primary-darker: #00d2f0;
-  --ifm-color-primary-darkest: #00add6;
-  --ifm-color-primary-light: #52e9ff;
-  --ifm-color-primary-lighter: #66ebff;
-  --ifm-color-primary-lightest: #a3f3ff;
-  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+  --ifm-color-primary: #0d1213;
+  --ifm-color-primary-dark: #0d0f0f;
+  --ifm-color-primary-darker: #0a0c0c;
+  --ifm-color-primary-darkest: #121414;
+  --ifm-color-primary-light: #0f1111;
+  --ifm-color-primary-lighter: #0a0c0c;
+  --ifm-color-primary-lightest: #070808;
+  --docusaurus-highlighted-code-line-bg: rgb(250, 239, 239);
 }
   

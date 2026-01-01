@@ -17,15 +17,21 @@ const config: Config = {
   // Set the production url of your site here
   url: 'https://your-docusaurus-site.example.com',
   // Set the /<baseUrl>/ pathname under which your site is served
-  // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  // For GitHub pages deployment, it is often '/<projectName>/
+   baseUrl: '/',
+
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'MaryamNazir', // Usually your GitHub org/user name.
+  organizationName: 'Maryam-Nazir', // Usually your GitHub org/user name.
   projectName: 'Humanoid-Robotics-Book', // Usually your repo name.
+  deploymentBranch: 'gh-pages',
 
-  onBrokenLinks: 'throw',
+
+  onBrokenLinks: 'warn',
+  onBrokenMarkdownLinks: 'warn',
+ 
+  // onBrokenLinks: 'throw',
 
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
@@ -54,8 +60,10 @@ const config: Config = {
           },
           // Please change this to your repo.
           // Remove this to remove the "edit this page" links.
+          
+    
           editUrl:
-            'https://github.com/facebook/docusaurus/tree/main/packages/create-docusaurus/templates/shared/',
+           'https://github.com/your-github-username/physical-ai-book/tree/main/',
           // Useful options to enforce blogging best practices
           onInlineTags: 'warn',
           onInlineAuthors: 'warn',
@@ -83,11 +91,11 @@ const config: Config = {
       items: [
         {
           type: 'docSidebar',
-          sidebarId: 'tutorialSidebar',
+          sidebarId: 'robotic',
           position: 'left',
           label: 'Start Reading 📖',
         },
-        {to: '/blog', label: 'TextBook', position: 'left'},
+       // {to: '/blog', label: 'TextBook', position: 'left'},
         {
           href: 'https://github.com/Maryam-Nazir',
           label: 'GitHub',
@@ -103,7 +111,7 @@ const config: Config = {
           items: [
             {
               label: 'ROS 2 Basics',
-              to: '/docs/book-chapters/02-ros2-basics',
+              to:  '/docs/robotic/ros2-basics',
             },
           ],
         },
@@ -129,7 +137,7 @@ const config: Config = {
           items: [
             {
               label: 'Linkedin',
-              href: 'in/maryam-nazir-5415b22b6',
+              href: 'https://www.linkedin.com/in/maryam-nazir-5415b22b6 ',
             },
             {
               label: 'GitHub',
@@ -138,7 +146,7 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} 'Physical AI & Humanoid Robotics Textbook, Built with ❤️ by Maryam Nazir .`,
+      copyright: `Copyright © ${new Date().getFullYear()} 'Physical AI & Humanoid Robotics Textbook by Maryam Nazir .`,
     },
     prism: {
       theme: prismThemes.github,
